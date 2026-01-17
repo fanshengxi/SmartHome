@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="choice1">
+        <item>温度</item>
+        <item>湿度</item>
+        <item>光照</item>
+        <item>烟雾</item>
+        <item>气压</item>
+        <item>二氧化碳</item>
+        <item>PM2.5</item>
+    </string-array>
+    <string-array name="choice2">
+        <item>小于</item>
+        <item>大于</item>
+    </string-array>
+    <string-array name="choice3">
+        <item>射灯开</item>
+        <item>射灯关</item>
+        <item>电视开</item>
+        <item>电视关</item>
+        <item>DVD开</item>
+        <item>DVD关</item>
+        <item>窗帘开</item>
+        <item>窗帘关</item>
+        <item>窗帘停</item>
+    </string-array>
+</resources>

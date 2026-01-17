@@ -1,0 +1,415 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AbsoluteLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="715dp"
+    android:layout_height="500dp">
+
+    <LinearLayout
+        android:layout_width="450dp"
+        android:layout_height="90dp"
+        android:layout_x="32dp"
+        android:layout_y="63dp">
+
+        <AbsoluteLayout
+            android:layout_width="130dp"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="温度"
+                android:textColor="@android:color/black"
+                android:textSize="18dp" />
+
+            <TextView
+                android:id="@+id/frag1_tem_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_x="0dp"
+                android:layout_y="50dp"
+                android:textColor="@android:color/black"
+                android:textSize="18dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_x="70dp"
+                android:layout_y="50dp"
+                android:text="℃"
+                android:textColor="@android:color/black"
+                android:textSize="15dp" />
+        </AbsoluteLayout>
+
+        <AbsoluteLayout
+            android:layout_width="130dp"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_x="0dp"
+                android:layout_y="0dp"
+                android:text="湿度"
+                android:textColor="@android:color/black"
+                android:textSize="18dp" />
+
+            <TextView
+                android:id="@+id/frag1_hum_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_x="0dp"
+                android:layout_y="50dp"
+                android:textColor="@android:color/black"
+                android:textSize="18dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_x="70dp"
+                android:layout_y="50dp"
+                android:text="%"
+                android:textColor="@android:color/black"
+                android:textSize="15dp" />
+        </AbsoluteLayout>
+
+        <AbsoluteLayout
+            android:layout_width="130dp"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_x="0dp"
+                android:text="光照"
+                android:textColor="@android:color/black"
+                android:textSize="18dp" />
+
+            <TextView
+                android:id="@+id/frag1_ill_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_x="0dp"
+                android:layout_y="50dp"
+                android:textColor="@android:color/black"
+                android:textSize="18dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_x="70dp"
+                android:layout_y="50dp"
+                android:text="Lux"
+                android:textColor="@android:color/black"
+                android:textSize="15dp" />
+        </AbsoluteLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="500dp"
+        android:layout_height="wrap_content"
+        android:layout_x="31dp"
+        android:layout_y="218dp"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <AbsoluteLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@mipmap/equipment_right">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_x="5dp"
+                    android:layout_y="5dp"
+                    android:src="@mipmap/lamp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_x="60dp"
+                    android:layout_y="5dp"
+                    android:text="射灯"
+                    android:textColor="@android:color/black"
+                    android:textSize="18dp" />
+
+                <SeekBar
+                    android:id="@+id/frag1_lamp_sb"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:layout_x="10dp"
+                    android:layout_y="40dp"
+                    android:max="1"
+                    android:thumb="@mipmap/thumb" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_x="15dp"
+                    android:layout_y="65dp"
+                    android:text="关"
+                    android:textColor="@android:color/black" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_x="95dp"
+                    android:layout_y="65dp"
+                    android:text="开"
+                    android:textColor="@android:color/black" />
+            </AbsoluteLayout>
+
+            <AbsoluteLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:background="@mipmap/equipment">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_x="5dp"
+                    android:layout_y="5dp"
+                    android:src="@mipmap/door" />
+
+                <CheckBox
+                    android:id="@+id/frag1_door_cb"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_x="55dp"
+                    android:layout_y="11dp"
+                    android:button="@drawable/device_cb" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_x="57dp"
+                    android:layout_y="57dp"
+                    android:text="门禁"
+                    android:textColor="@android:color/black"
+                    android:textSize="18dp" />
+            </AbsoluteLayout>
+
+            <AbsoluteLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@mipmap/equipment_right">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_x="5dp"
+                    android:layout_y="5dp"
+                    android:src="@mipmap/air" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_x="60dp"
+                    android:layout_y="5dp"
+                    android:text="空调"
+                    android:textColor="@android:color/black"
+                    android:textSize="18dp" />
+
+                <SeekBar
+                    android:id="@+id/frag1_air_sb"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:layout_x="10dp"
+                    android:layout_y="40dp"
+                    android:max="1"
+                    android:thumb="@mipmap/thumb" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_x="15dp"
+                    android:layout_y="65dp"
+                    android:text="关"
+                    android:textColor="@android:color/black" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_x="95dp"
+                    android:layout_y="65dp"
+                    android:text="开"
+                    android:textColor="@android:color/black" />
+            </AbsoluteLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp">
+
+            <AbsoluteLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@mipmap/equipment_right">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_x="5dp"
+                    android:layout_y="5dp"
+                    android:src="@mipmap/hum" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_x="60dp"
+                    android:layout_y="5dp"
+                    android:text="加湿器"
+                    android:textColor="@android:color/black"
+                    android:textSize="18dp" />
+
+                <SeekBar
+                    android:id="@+id/frag1_ah_sb"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:layout_x="10dp"
+                    android:layout_y="40dp"
+                    android:max="1"
+                    android:thumb="@mipmap/thumb" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_x="15dp"
+                    android:layout_y="65dp"
+                    android:text="关"
+                    android:textColor="@android:color/black" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_x="95dp"
+                    android:layout_y="65dp"
+                    android:text="开"
+                    android:textColor="@android:color/black" />
+            </AbsoluteLayout>
+
+            <AbsoluteLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:background="@mipmap/equipment">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_x="5dp"
+                    android:layout_y="5dp"
+                    android:src="@mipmap/day" />
+
+                <CheckBox
+                    android:id="@+id/frag1_mode1_cb"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_x="55dp"
+                    android:layout_y="11dp"
+                    android:button="@drawable/device_cb" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_x="45dp"
+                    android:layout_y="56dp"
+                    android:text="起床模式"
+                    android:textColor="@android:color/black"
+                    android:textSize="18dp" />
+            </AbsoluteLayout>
+
+            <AbsoluteLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@mipmap/equipment_right">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_x="5dp"
+                    android:layout_y="5dp"
+                    android:src="@mipmap/sleep" />
+
+                <CheckBox
+                    android:id="@+id/frag1_mode2_cb"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_x="55dp"
+                    android:layout_y="11dp"
+                    android:button="@drawable/device_cb" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_x="45dp"
+                    android:layout_y="56dp"
+                    android:text="睡眠模式"
+                    android:textColor="@android:color/black"
+                    android:textSize="18dp" />
+            </AbsoluteLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <ImageView
+        android:layout_width="266dp"
+        android:layout_height="486dp"
+        android:layout_x="439dp"
+        android:layout_y="4dp"
+        android:src="@mipmap/record_bg" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="490dp"
+        android:layout_y="30dp"
+        android:text="您可以这样说:"
+        android:textColor="@android:color/white"
+        android:textSize="25dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="507dp"
+        android:layout_y="83dp"
+        android:text="打开射灯"
+        android:textColor="@android:color/white"
+        android:textSize="30dp" />
+
+    <ImageView
+        android:id="@+id/frag1_record"
+        android:layout_width="43dp"
+        android:layout_height="48dp"
+        android:layout_x="545dp"
+        android:layout_y="397dp"
+        android:clickable="true"
+        android:src="@mipmap/record" />
+
+    <android.support.v4.view.ViewPager
+        android:id="@+id/frag1_viewPager"
+        android:layout_width="550dp"
+        android:layout_height="400dp"
+        android:background="@android:color/white"
+        android:visibility="invisible"
+        android:layout_x="50dp"
+        android:layout_y="49dp"></android.support.v4.view.ViewPager>
+
+    <TextView
+        android:id="@+id/fra1_cancel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="539dp"
+        android:layout_y="57dp"
+        android:background="@mipmap/cancel"
+        android:gravity="center"
+        android:text="取消"
+        android:textColor="@android:color/black"
+        android:visibility="invisible" />
+
+</AbsoluteLayout>
